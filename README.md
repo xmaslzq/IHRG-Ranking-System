@@ -17,10 +17,10 @@ Table 4.25 summarises the comparisons across all four games.
 
 ## How to read the comparisons
 
-- **Recorded draw.** The organisers’ pairings and bye for that round.
-- **Generated draw.** The alternative pairings and bye proposed by the engine using the state available before the round.
-- **Replay Points.** Cumulative match points recalculated from recorded results and awards under the replay rules.
-- **Published Round Points.** Cumulative match points in the organisers’ published standings.
+- **Recorded draw.** The organisers’ pairings and bye for that round, shown in "Round x pair"
+- **Generated draw.** The alternative pairings and bye proposed by the engine using the state available before the round, shown in "Round x pair gen"
+- **Replay Points.** Cumulative match points recalculated from recorded results and awards under the replay rules, shown in "Round x result gen"
+- **Published Round Points.** Cumulative match points in the organisers’ published standings, shown in "Round x result"
 
 The replay starts with the recorded Round 1 draw. For each later comparison, use the standings and opponent history through the preceding round to evaluate both draws. Use a common points baseline for the two draws, then count how many fixtures pair halls with equal points and sum the absolute points gaps. Count byes separately. Recorded match results and awards advance the replay to the next round.
 
