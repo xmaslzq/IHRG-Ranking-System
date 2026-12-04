@@ -10,8 +10,8 @@ Use the game and round to locate the corresponding scorecards, standings and dra
 | --- | --- | --- | --- |
 | Othello | Rounds 2–6 | §4.7.1, Tables 4.10–4.12 | Recorded and generated pairings, forecast balance, and same-score counts under Replay Points and Published Round Points. |
 | Darts | Rounds 2–6 | §4.7.2, Tables 4.13–4.17 | Wins, byes and walkovers, draw alignment under both scoring rules, final replay standings and tie-break differences. |
-| Chinese Chess (C-Chess) | Rounds 2–6 | §4.7.3.1, Tables 4.18–4.19 | Draw alignment, forecast balance and the reconciliation of cumulative Board Points. |
-| I-Chess | Rounds 3, 4 and 6 | §4.7.3.2, Tables 4.20–4.23 | Verified Game Points, draw alignment and the Round 6 trade-off between same-score pairings and the largest points gap. Rounds 2 and 5 are recorded-only in Table 4.21. |
+| Chinese Chess (C-Chess) | Rounds 2–6 | 4.7.3.1, Tables 4.18–4.19 | Draw alignment, forecast balance and the reconciliation of cumulative Board Points. |
+| I-Chess | Rounds 3, 4 and 6 | 4.7.3.2, Tables 4.20–4.23 | Verified Game Points, draw alignment and the Round 6 trade-off between same-score pairings and the largest points gap. Rounds 2 and 5 are recorded-only in Table 4.21. |
 
 Table 4.25 summarises the comparisons across all four games.
 
